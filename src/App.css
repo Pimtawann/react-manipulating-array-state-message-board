@@ -40,6 +40,8 @@ body {
   background-color: var(--highlight-color);
   padding: 20px;
   border-radius: 15px;
+  display: flex;
+
 }
 
 .message-text-input {
@@ -99,3 +101,4 @@ input::placeholder {
   height: 50px;
   cursor: pointer;
 }
+
